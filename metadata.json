@@ -1,0 +1,6 @@
+{
+  "name": "ClipForge",
+  "description": "Upload videos, auto-cut viral shorts with AI-powered captions, trending background music, and studio effects, then export straight to your device gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
